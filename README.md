@@ -1,21 +1,34 @@
-# Hi there, I'm Santhosh! 👋
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=[YourUsername]&label=Profile%20views&color=0e75b6&style=flat" alt="views" />
-</p>
-I am a **Software Engineer** focused on building high-performance systems with **Java**. I love solving complex challenges through **Data Structures and Algorithms** and am constantly refining my backend engineering skills.
+## Hi there, I'm Santhosh 👋
+
+
+💻 **Software Engineer** | ☕ **Java**  
+🚀 Passionate about building **high‑performance systems** and solving **complex problems** using **Data Structures & Algorithms**.
+
 ---
-### 🛠 My Tech Stack
-| Category | Tools & Languages |
-| :--- | :--- |
-| **Languages** | Java (Core & Advanced), SQL |
-| **Problem Solving** | Data Structures & Algorithms (DSA) |
-| **Tools** | Git, GitHub, Maven |
-| **Databases** | MySQL, PostgreSQL |
+
+## 🛠️ Tech Stack
+
+- 💡 **Languages:** Java
+- 🧠 **Problem Solving:** Data Structures & Algorithms (DSA)  
+- 🧩 **Frameworks:** Spring, Spring Boot, Hibernate, JPA  
+- 🗄️ **Databases:** MySQL, PostgreSQL  
+- 🛠️ **Tools:** Git, GitHub, Maven   
+
 ---
-### 🔭 Current Focus
-* 🚀 **Mastering DSA:** Deep diving into algorithmic patterns and recursion.
-* ☕ **Java Ecosystem:** Building scalable backend applications.
-* 📈 **Growth:** Transitioning into high-impact Java development roles.
+
+## 🔭 Current Focus
+
+- 🚀 Mastering **DSA** (algorithms, recursion & problem‑solving patterns)  
+- ☕ Building **scalable applications** using Java  
+- 📈 Preparing for **high‑impact Java roles**  
+
 ---
-### 📫 Let's Connect
-[**Email**](gsnsanthoshreddy@gmail.com)
+
+## 📫 Let’s Connect
+
+- 📧 **Email:** gsnsanthoshreddy@gmail.com  
+- 💻 **GitHub:** https://github.com/santhosh7123  
+
+---
+
+⭐ *Always learning. Always building.*
